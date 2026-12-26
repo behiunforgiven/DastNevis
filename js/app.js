@@ -883,7 +883,6 @@ const App = (() => {
   function initSearch() {
     const input = document.getElementById('search-input');
     const form = document.getElementById('search-form');
-    const engineIcon = document.getElementById('search-engine-icon');
 
     if (form && input) {
       form.addEventListener('submit', (e) => {
