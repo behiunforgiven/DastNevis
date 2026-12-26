@@ -48,9 +48,6 @@ const App = (() => {
     // Initialize Shortcuts (Instant synchronous render from cache, then background sync)
     initShortcuts();
 
-    // Initialize To-Dos (Instant synchronous render from cache, then background sync)
-    initTodos();
-
     // Initialize Music Player (Instant synchronous)
     initMusicPlayer();
 
